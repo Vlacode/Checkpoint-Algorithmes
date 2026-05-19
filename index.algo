@@ -1,0 +1,27 @@
+ALGORITHM checkpoint_et_leurs_éléments
+VAR
+    longueur, mots, voyelles : INTEGER:=0;
+    c : CHAR;
+BEGIN
+    longueur := 0;
+    mots := 1;
+    voyelles := 0;
+    read(c);
+
+    WHILE (c<>'.') DO
+        longueur := longueur + 1;
+        IF (c=' ') THEN
+            mots := mots + 1;
+        END_IF
+        IF (c='a' OR c='e' OR c='o' OR c='u' OR c='i') THEN
+            voyelles := voyelles + 1;
+        END_IF
+
+        read(c);
+        
+    END_WHILE
+
+    WRITE(longueur);
+    WRITE(mots);
+    WRITE(voyelles);
+END
